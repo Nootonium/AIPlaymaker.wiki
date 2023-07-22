@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome to AIPlaymaker, a project born out of a profound curiosity for advanced AI algorithms and a passion for constant learning and growth. 
 
 As the creator of this project, my journey in the realm of coding and problem-solving has been one filled with challenges, each of which has only bolstered my skills and amplified my thirst for knowledge. While my fascination for AI and Machine Learning has always been the driving force, it's the excitement of expanding my skills and venturing into uncharted territories that gives me the motivation to continue this exploration.
