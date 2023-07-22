@@ -1,5 +1,3 @@
-## Getting Started
-
 To get started with AIPlayMaker, you'll need to have [Poetry](https://python-poetry.org/docs/) installed. If you don't have Poetry, you can install it with the following command:
 
 ```sh
