@@ -6,7 +6,7 @@ Whether you're an AI enthusiast, game developer, or someone interested in unders
 
 ## Pages
 
-- [**Introduction**](link-to-introduction): Learn about the project, its goals, and the team behind it.
+- [**Introduction**](https://github.com/Nootonium/AIPlaymaker/wiki/Introduction): Learn about the project, its goals, and the team behind it.
 - [**Getting Started**](link-to-getting-started): Step by step guide to set up and run AIPlaymaker on your local machine.
 - [**API Usage**](link-to-api-usage): Understand how to interact with the service using our REST API.
 - [**Supported Games**](link-to-supported-games): Learn about the games AIPlaymaker currently supports and the AI techniques employed.
